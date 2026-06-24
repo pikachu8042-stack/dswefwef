@@ -1,0 +1,140 @@
+@font-face {
+  font-family: "comic_sans_ms_pixel_rus_eng";
+  src: url("Comic Sans MS pixel rus eng/comic_sans_ms_pixel_rus_eng.ttf");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.card {
+  border: 2px solid white;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.fondo {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background-image: url("img/WhatsApp Image 2026-04-26 at 1.14.29 AM.jpeg");
+  background-position: center;
+  background-size: cover;
+
+  filter: blur(2px) brightness(0.9);
+
+  z-index: -1;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "comic_sans_ms_pixel_rus_eng", cursive;
+
+  padding: 15px 25px;
+
+  background: #42d9f5;
+
+  border-top: 4px solid white;
+  border-left: 4px solid white;
+
+  border-right: 4px solid gray;
+  border-bottom: 4px solid gray;
+
+  box-shadow:
+    inset 2px 2px 0 #dfffff,
+    inset -2px -2px 0 #555,
+    0 0 15px cyan;
+
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  font-size: 18px;
+  font-family: "comic_sans_ms_pixel_rus_eng", cursive;
+  text-shadow: 
+    -1px 0 rgb(255, 255, 255), 
+    1px 0 rgb(255, 255, 255), 
+    0 -1px rgb(255, 255, 255), 
+    0 1px rgb(255, 255, 255);
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-buttons button {
+    background: #c0c0c0;
+  color: black;
+  border: 2px solid #ffffff;
+  border-radius: 0;
+  box-shadow: 2px 2px 0 #000;
+    font-family: "comic_sans_ms_pixel_rus_eng", cursive;
+
+
+  transition: 0.1s ease;
+}
+
+.nav-buttons button:hover {
+  background: rgba(120, 120, 120, 0.9);
+  transform: scale(1.3) rotate(-1deg);
+}
+.cuadrofeo{
+    width: 80%;
+  margin: 50px auto;
+
+  padding: 20px;
+
+  background: #42d9f5;
+
+  border-top: 4px solid white;
+  border-left: 4px solid white;
+
+  border-right: 4px solid gray;
+  border-bottom: 4px solid gray;
+
+  box-shadow:
+    inset 2px 2px 0 #dfffff,
+    inset -2px -2px 0 #555,
+    0 0 15px cyan;
+
+  font-family: "comic_sans_ms_pixel_rus_eng", cursive;
+
+  color: black;
+
+}
+.flechitauwu {
+  width: 50px;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+    transition: transform 0.1s ease;
+}
+.flechitauwu:hover{
+  transform: scale(1.2) rotate(-5deg);
+}
+.flechitauwu2 {
+  width: 40px;
+  height: auto;
+
+  position: fixed;
+
+  bottom: 30px;
+  left: 30px;
+
+  transform: scaleX(-1);
+
+  transition: transform 0.2s ease;
+}
+.flechitauwu2:hover{
+  transform: scaleX(-1) scale(1.2);
+}

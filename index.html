@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1AÑO:D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- POPUP DE BIENVENIDA -->
+<div id="popup-overlay">
+  <div id="popup">
+    <div class="popup-titlebar">
+      <span>ATENCION !!</span>
+      <button onclick="cerrarPopup()">✕</button>
+    </div>
+    <div class="popup-body">
+      <div class="popup-icon"><img src="https://images3.memedroid.com/images/UPLOADED347/5dd1a8bf9c12d.jpeg" alt="bugcat"></div>
+      <p>GRACIAS POR SU ATENCION!!<br></p>
+      <p class="popup-sub">✨ 1 año juntoz ✨</p>
+      <button class="popup-ok" onclick="cerrarPopup()">[ ENTRAR &hearts; ]</button>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar">
+  <div class="logo rainbow-text">Lyly &amp; Jaby</div>
+  <div class="nav-buttons">
+    <a href="index.html"><button>inicio</button></a>
+    <a href="Cartapendeja.html"><button>Carta</button></a>
+    <a href="Recuerdoz.html"><button>Recuerdos</button></a>
+  </div>
+</nav>
+
+<!-- MARQUEE ROMÁNTICO -->
+<div class="marquee-wrapper">
+  <marquee behavior="scroll" direction="left" scrollamount="4">
+    💙 1 año juntoz 💙 &nbsp;&nbsp;&nbsp;
+    grazias x zer el : de mi v &nbsp;&nbsp;&nbsp;
+    🐱 oie te amo muchote :VvVv 🐱 &nbsp;&nbsp;&nbsp;
+    zin ti estoy mas solo k la graza sin momos :v &nbsp;&nbsp;&nbsp;
+    💙 1 año juntoz 💙 &nbsp;&nbsp;&nbsp;
+    erez el charlie de mi kirk &nbsp;&nbsp;&nbsp;
+    🐱 lezbiana la ke lo lea 🐱 &nbsp;&nbsp;&nbsp;
+    eee soy trans sans* (teamo inmensamente aiuda) &nbsp;&nbsp;&nbsp;
+  </marquee>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="img/logo (1).png" alt="1 año juntoz">
+</section>
+
+<!-- CONTADOR DE DÍAS -->
+<div class="contador-wrapper">
+  <div class="contador-label">llevamos juntoz:</div>
+  <div class="contador-display">
+    <span class="lcd" id="dias">000</span><span class="lcd-label">días</span>
+    <span class="lcd" id="horas">00</span><span class="lcd-label">hrs</span>
+    <span class="lcd" id="minutos">00</span><span class="lcd-label">min</span>
+    <span class="lcd" id="segundos">00</span><span class="lcd-label">seg</span>
+  </div>
+</div>
+
+<!-- BOTONES PRINCIPALES -->
+<div class="pito">
+  <a href="Cartapendeja.html"><button>Carta</button></a>
+  <a href="Recuerdoz.html"><button>Recuerdos</button></a>
+  <a href="Meses.html"><button>Meses</button></a>
+  <a href="https://jcw87.github.io/c2-sans-fight/"><button>Sans</button></a>
+</div>
+
+<!-- FOOTER -->
+<footer class="copyright">
+  </a>
+  <p>© 2026 Chabipaginas™ SA de CV</p>
+  <p>dedikada a la persona mas especial de mi bida. lesbiana la que lo lea, un saludo a la grasa :v</p>
+</footer>
+
+<!-- CORAZONES QUE SIGUEN EL MOUSE -->
+<script src="script.js"></script>
+<script>
+  // ── POPUP ──
+  function cerrarPopup() {
+    document.getElementById('popup-overlay').style.display = 'none';
+  }
+
+  function actualizarContador() {
+    const fechaInicio = new Date('2025-06-29T18:00:00');
+    const ahora = new Date();
+    const diff = ahora - fechaInicio;
+    const dias = Math.floor(diff / (1000*60*60*24));
+    const horas = Math.floor((diff % (1000*60*60*24)) / (1000*60*60));
+    const minutos = Math.floor((diff % (1000*60*60)) / (1000*60));
+    const segundos = Math.floor((diff % (1000*60)) / 1000);
+    document.getElementById('dias').textContent = String(dias).padStart(3,'0');
+    document.getElementById('horas').textContent = String(horas).padStart(2,'0');
+    document.getElementById('minutos').textContent = String(minutos).padStart(2,'0');
+    document.getElementById('segundos').textContent = String(segundos).padStart(2,'0');
+  }
+  actualizarContador();
+  setInterval(actualizarContador, 1000);
+</script>
+</body>
+</html>
